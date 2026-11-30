@@ -41,6 +41,7 @@
     },
     "@azure/core-xml": {
       "fast-xml-parser": "5.12.0"
-    }
+    },
+    "@fastify/busboy": "3.2.2"
   }
 }
